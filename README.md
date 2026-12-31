@@ -17,4 +17,4 @@ I put together a workflow for narrated mystery shorts. It handles token renewal 
 
 ## What I'm learning
 
-I'm working on React components and state management, and practising Python and C++. Away from the keyboard, I play football, basketball and chess.
+I'm working on React components and state management. Away from the keyboard, I play football, basketball and chess.
